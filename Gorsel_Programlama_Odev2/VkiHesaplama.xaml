@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Gorsel_Programlama_Odev2.VkiHesaplama"
+             Title="Vücut Kitle İndeksi"
+             BackgroundColor="#F5F5F5">
+
+    <VerticalStackLayout Spacing="18" Padding="25" VerticalOptions="Center">
+
+        <Label Text="VKİ = Kilo / (Boy * Boy)"
+               FontSize="18"
+               FontAttributes="Bold"
+               TextColor="#00695C"
+               HorizontalOptions="Center" />
+
+        <HorizontalStackLayout Spacing="10">
+            <Label Text="Kilonuz (kg):" FontAttributes="Bold" TextColor="#333333" />
+            <Label x:Name="etiketKilo" Text="70.0 kg" FontAttributes="Bold" TextColor="#00695C" />
+        </HorizontalStackLayout>
+
+        <Slider x:Name="kaydiriciKilo"
+                Minimum="30"
+                Maximum="200"
+                Value="70"
+                ThumbColor="#00695C"
+                MinimumTrackColor="#00695C"
+                ValueChanged="DegerDegisti" />
+
+        <HorizontalStackLayout Spacing="10">
+            <Label Text="Boyunuz (cm):" FontAttributes="Bold" TextColor="#333333" />
+            <Label x:Name="etiketBoy" Text="170.0 cm" FontAttributes="Bold" TextColor="#00695C" />
+        </HorizontalStackLayout>
+
+        <Slider x:Name="kaydiriciBoy"
+                Minimum="100"
+                Maximum="230"
+                Value="170"
+                ThumbColor="#00695C"
+                MinimumTrackColor="#00695C"
+                ValueChanged="DegerDegisti" />
+
+        <Label x:Name="etiketVkiSonuc"
+               Text="24.22"
+               FontSize="28"
+               FontAttributes="Bold"
+               TextColor="#004D40"
+               Margin="0,15,0,0"
+               HorizontalOptions="Center" />
+
+        <Label x:Name="etiketVkiDurum"
+               Text="Normal Kilolu"
+               FontSize="20"
+               FontAttributes="Bold"
+               TextColor="#00695C"
+               HorizontalOptions="Center" />
+
+    </VerticalStackLayout>
+</ContentPage>

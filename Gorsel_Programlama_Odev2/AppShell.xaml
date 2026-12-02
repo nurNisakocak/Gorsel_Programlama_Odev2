@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Gorsel_Programlama_Odev2.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Gorsel_Programlama_Odev2"
+    Shell.FlyoutBehavior="Flyout"
+    Shell.BackgroundColor="#00695C"
+    Shell.TitleColor="White"
+    Shell.ForegroundColor="White"
+    Title="Gorsel_Programlama_Odev2">
+
+    <ShellContent
+        Title="Ana Sayfa"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+    <ShellContent
+        Title="Kredi Hesaplama"
+        ContentTemplate="{DataTemplate local:KrediHesaplama}"
+        Route="KrediHesaplama" />
+
+    <ShellContent
+        Title="Vücut Kitle İndeksi"
+        ContentTemplate="{DataTemplate local:VkiHesaplama}"
+        Route="VkiHesaplama" />
+
+    <ShellContent
+        Title="Renk Seçici"
+        ContentTemplate="{DataTemplate local:RenkSecici}"
+        Route="RenkSecici" />
+
+</Shell>
